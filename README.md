@@ -27,10 +27,11 @@
 
 <p align="center">
   <b>Languages:</b>
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.de.md">Deutsch</a> ·
   <a href="README.es.md">Español</a> ·
-  <a href="README.fr.md">Français</a>
+  <a href="README.pt-BR.md">Português (BR)</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.cs.md">Čeština</a>
 </p>
 
 ---
