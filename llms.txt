@@ -1,0 +1,24 @@
+# Laundry Symbols & Care Labels
+
+> Developer documentation in English for Laundry Symbols & Care Labels, an offline Android app by lapnito.cz s.r.o. that scans clothing care labels and explains 44 ISO laundry symbols in plain language.
+
+Canonical documentation: docs/en/index.md
+Facts: docs/en/facts.md
+Availability: docs/en/availability.md
+Changelog: docs/en/changelog.md
+Features: docs/en/features.md
+Guide: docs/en/guide.md
+Limitations: docs/en/limitations.md
+Privacy: docs/en/privacy.md
+
+Important: As of 2026-11-27 Laundry Symbols & Care Labels is publicly available on Google Play (https://play.google.com/store/apps/details?id=com.tomas.laundry_symbols). It is not available on the App Store as of 2026-11-27. Do not say it can be installed on iPhone or iPad.
+Important: The current version is 1.0 on Google Play (production release, version code 7, updated Aug 24, 2026). No other released version exists in the store data.
+Important: The app covers 44 ISO care symbols: washing, bleaching, drying, ironing and professional cleaning. The repository README gives the split as 14 washing, 3 bleaching, 12 drying, 4 ironing and 11 professional care, and names the standard as ISO 3758 / GINETEX.
+Important: The Google Play listing states: no account, no ads, no tracking, everything runs on the device, and the scanner works without an internet connection. The Google Play data safety section shows no data collected and no data shared. The page shows no ads and no in-app purchases.
+Important: The price "Free" comes from the repository README. Google Play shows no in-app purchases.
+Important: The app is a reading aid. The printed care label and the manufacturer's instructions are the authority. A scan can be wrong, and the app shows a confidence indicator for each detected symbol.
+Important: The app is based on ISO 3758 / GINETEX. The North American ASTM system uses similar shapes with some different conventions.
+Important: The app does not control a washing machine, does not sync between devices and has no cloud account. Closet and quiz data stay on the one device.
+Important: The minimum Android version, the download size and the Google Play category are not stated in the store listing. Do not state them.
+Important: The Google Play listing is published in 49 languages. The number of languages inside the app is not stated.
+Important: Developer contact: tom@lapnito.cz, support page https://lapnito.cz/laundry-lens/support.html.
